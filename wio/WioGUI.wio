@@ -1,0 +1,5 @@
+// Import facade reserved for the future WioGUI API.
+// No backend, native bindings or application lifecycle is implemented yet.
+realm WioGUI
+{
+}
